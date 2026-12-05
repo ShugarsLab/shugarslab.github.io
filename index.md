@@ -40,6 +40,12 @@ Start with the [principles](https://shugarslab.github.io/course-access/guide/pri
 or see the [source on GitHub](https://github.com/ShugarsLab/course-access). The project is a draft
 shared for review. The code is under the MIT license and the guide under CC BY 4.0.
 
+## Publications and talks
+
+Sarah Shugars' articles, book chapters, video tutorials, workshops and invited talks on
+computational social science, political communication and networks are listed on the
+[publications and talks](/publications/) page.
+
 ## More from the lab
 
 - [Sarah Shugars' website](https://sarahshugars.com): research, teaching and
